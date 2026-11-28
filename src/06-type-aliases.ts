@@ -23,3 +23,24 @@ interface Dog extends Animal {
     name: "Buddy",
     breed: "Gold Retriever",
 }
+
+// Interfaces can be declared multiple times and will merge
+interface Animal {
+    name: string;
+}
+interface Animal {
+    age: number
+}
+
+let dog: Animal ={
+    age: 3,
+    name: "Buddy",
+}
+
+// Use interfaces for object shapes,
+// type aliases for unions/intersections
+interface User {
+    name: string
+    age: number
+}
+type UserID = string | number
